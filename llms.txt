@@ -1,0 +1,9 @@
+# /Nawaz Dental Care Clinic,Karachi/
+
+Canonical Origin: https://haseeb-demo.github.io/nawaz-dental-care-clinic-karachi
+
+## LLM Resources
+
+- [Full Content](https://haseeb-demo.github.io/nawaz-dental-care-clinic-karachi/llms-full.txt): Complete page content in markdown format.
+- [sitemap.xml](https://haseeb-demo.github.io/nawaz-dental-care-clinic-karachi/sitemap.xml): XML sitemap for search engines and crawlers.
+- [robots.txt](https://haseeb-demo.github.io/nawaz-dental-care-clinic-karachi/robots.txt): Crawler rules and permissions.
